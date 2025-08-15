@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "293987202355",
+    "project_id": "login-page-a64ae",
+    "storage_bucket": "login-page-a64ae.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:293987202355:android:1995cb8a96f133e53eba46",
+        "android_client_info": {
+          "package_name": "com.example.login_page"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCRWKLNW5WHBEE0DsQ4850qI2xtgYV0hkM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
